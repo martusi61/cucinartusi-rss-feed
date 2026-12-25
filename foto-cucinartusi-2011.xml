@@ -1,0 +1,21 @@
+<?xml version='1.0' encoding='utf-8'?>
+<rss xmlns:atom="http://www.w3.org/2005/Atom" xmlns:media="http://search.yahoo.com/mrss/" version="2.0">
+  <channel>
+    <title>CucinArtusi.it - Album fotografici 2011</title>
+    <link>https://cucinartusi.it</link>
+    <atom:link href="https://raw.githubusercontent.com/martusi61/cucinartusi-rss-feed/main/foto-cucinartusi-2011.xml" rel="self" type="application/rss+xml" />
+    <description>Album fotografici pubblici di Maurizio Artusi, CucinArtusi.it, anno 2011: approfondimento enogastronomico in Sicilia.</description>
+    <language>it-it</language>
+    <lastBuildDate>Fri, 25 Dec 2026 17:22:52 +0000</lastBuildDate>
+    <ttl>1440</ttl>
+    <item>
+      <title>2011-11-21 Nascita di un Culinary Team</title>
+      <link>https://photos.app.goo.gl/X68x12YbS3ZyjnNE7</link>
+      <guid isPermaLink="true">https://photos.app.goo.gl/X68x12YbS3ZyjnNE7</guid>
+      <pubDate>Mon, 21 Nov 2011 12:00:00 +0000</pubDate>
+      <description>&lt;p&gt;&lt;img src="https://lh3.googleusercontent.com/pw/AP1GczP5ciX6n6GpKcCMipJffH04awfChZ28I9NNsuFoMLmeuWvAli9ZyY-tnMDNzDECVuoONtgJe-lM763XLsEwcQ-CGrDlZqRIMs4L7AZqGei-CQNmDNEQ=w600-h315-p-k" alt="" /&gt;&lt;/p&gt;&lt;p&gt;Album fotografico con 246 elementi.&lt;/p&gt;&lt;p&gt;&lt;a href="https://photos.app.goo.gl/X68x12YbS3ZyjnNE7"&gt;Guarda l'album su Google Foto&lt;/a&gt;&lt;/p&gt;</description>
+      <media:content url="https://lh3.googleusercontent.com/pw/AP1GczP5ciX6n6GpKcCMipJffH04awfChZ28I9NNsuFoMLmeuWvAli9ZyY-tnMDNzDECVuoONtgJe-lM763XLsEwcQ-CGrDlZqRIMs4L7AZqGei-CQNmDNEQ=w600-h315-p-k" medium="image" type="image/jpeg" width="600" height="315" />
+      <media:thumbnail url="https://lh3.googleusercontent.com/pw/AP1GczP5ciX6n6GpKcCMipJffH04awfChZ28I9NNsuFoMLmeuWvAli9ZyY-tnMDNzDECVuoONtgJe-lM763XLsEwcQ-CGrDlZqRIMs4L7AZqGei-CQNmDNEQ=w600-h315-p-k" width="600" height="315" />
+    </item>
+  </channel>
+</rss>

@@ -1,0 +1,12 @@
+<?xml version='1.0' encoding='utf-8'?>
+<rss xmlns:atom="http://www.w3.org/2005/Atom" version="2.0">
+  <channel>
+    <title>CucinArtusi.it - Album fotografici 2012</title>
+    <link>https://cucinartusi.it</link>
+    <atom:link href="https://raw.githubusercontent.com/martusi61/cucinartusi-rss-feed/main/foto-cucinartusi-2012.xml" rel="self" type="application/rss+xml" />
+    <description>Album fotografici pubblici di Maurizio Artusi, CucinArtusi.it, anno 2012: approfondimento enogastronomico in Sicilia.</description>
+    <language>it-it</language>
+    <lastBuildDate>Fri, 25 Dec 2026 16:54:38 +0000</lastBuildDate>
+    <ttl>1440</ttl>
+  </channel>
+</rss>
