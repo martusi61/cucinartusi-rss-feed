@@ -3,6 +3,7 @@
   <channel>
     <title>CucinArtusi.it - Calendario eventi futuri</title>
     <link>https://cucinartusi.it/component/option,com_simplecalendar/Itemid,118/view,calendar/</link>
+    <atom:link href="https://raw.githubusercontent.com/martusi61/cucinartusi-rss-feed/main/eventi-cucinartusi.xml" rel="self" type="application/rss+xml" />
     <description>Eventi enogastronomici e agroalimentari in Sicilia.</description>
     <language>it-it</language>
     <lastBuildDate>Fri, 25 Dec 2026 02:11:00 +0100</lastBuildDate>
