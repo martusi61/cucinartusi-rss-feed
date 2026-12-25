@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:media="http://search.yahoo.com/mrss/">
+  <channel>
+    <title>CucinArtusi.it - Calendario eventi futuri</title>
+    <link>https://cucinartusi.it/component/option,com_simplecalendar/Itemid,118/view,calendar/</link>
+    <description>Eventi enogastronomici e agroalimentari in Sicilia.</description>
+    <language>it-it</language>
+    <lastBuildDate>Fri, 25 Dec 2026 02:11:00 +0100</lastBuildDate>
+    <ttl>240</ttl>
+    <generator>AvaMau per CucinArtusi.it</generator>
+    <image>
+      <url>https://cucinartusi.it/images/banners/calendario.jpg</url>
+      <title>CucinArtusi.it - Calendario eventi futuri</title>
+      <link>https://cucinartusi.it/component/option,com_simplecalendar/Itemid,118/view,calendar/</link>
+      <width>200</width>
+      <height>199</height>
+    </image>
+    <item>
+      <title>Sicilia da campioni, il gusto di un'identità – Mar 29.12.2026</title>
+      <link>https://cucinartusi.it/component/option,com_simplecalendar/Itemid,118/id,1283/view,detail/</link>
+      <description>&lt;img src="https://cucinartusi.it/images/banners/calendario.jpg" alt="Calendario eventi CucinArtusi.it" /&gt;&lt;br /&gt;Data: Mar 29.12.2026&lt;br /&gt;Luogo: Grand Hotel Piazza Borsa&lt;br /&gt;Indirizzo: Via dei Cartari 18 - Palermo&lt;br /&gt;Categoria: Seminari e convegni</description>
+      <category>Seminari e convegni</category>
+      <guid isPermaLink="false">cucinartusi-evento-bd647e3c7ae0e38d2444bdf0cac7727f8738601b</guid>
+      <pubDate>Fri, 25 Dec 2026 02:11:00 +0100</pubDate>
+      <media:content url="https://cucinartusi.it/images/banners/calendario.jpg" medium="image" type="image/jpeg" width="200" height="199" />
+      <media:thumbnail url="https://cucinartusi.it/images/banners/calendario.jpg" width="200" height="199" />
+    </item>
+  </channel>
+</rss>
