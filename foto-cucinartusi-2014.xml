@@ -6,7 +6,7 @@
     <atom:link href="https://raw.githubusercontent.com/martusi61/cucinartusi-rss-feed/main/foto-cucinartusi-2014.xml" rel="self" type="application/rss+xml" />
     <description>Album fotografici pubblici di Maurizio Artusi, CucinArtusi.it, anno 2014: approfondimento enogastronomico in Sicilia.</description>
     <language>it-it</language>
-    <lastBuildDate>Mon, 28 Dec 2026 05:10:57 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 28 Dec 2026 14:07:08 +0000</lastBuildDate>
     <ttl>1440</ttl>
     <item>
       <title>2014-12-21 Macelleria Lo Neri</title>
@@ -1219,7 +1219,9 @@
       <link>https://photos.app.goo.gl/CjJoxb8uXjx6HXi86</link>
       <guid isPermaLink="true">https://photos.app.goo.gl/CjJoxb8uXjx6HXi86</guid>
       <pubDate>Wed, 15 Jan 2014 12:00:00 +0000</pubDate>
-      <description>&lt;p&gt;Album fotografico con 42 elementi.&lt;/p&gt;&lt;p&gt;&lt;a href="https://photos.app.goo.gl/CjJoxb8uXjx6HXi86"&gt;Guarda l'album su Google Foto&lt;/a&gt;&lt;/p&gt;</description>
+      <description>&lt;p&gt;&lt;img src="https://lh3.googleusercontent.com/pw/AP1GczOX8HDFN36M5arz7FAKvdGl2ZSBpwG7_zR6SQwnWiZ_t8ML8_TBiDCUFuarTNgpQ43qCM_uV5mMP2YqbBjKxV1W0eE4Yp-fMiRwla0FyGFmPd6wl9lu=w600-h315-p-k" alt="" /&gt;&lt;/p&gt;&lt;p&gt;Album fotografico con 42 elementi.&lt;/p&gt;&lt;p&gt;&lt;a href="https://photos.app.goo.gl/CjJoxb8uXjx6HXi86"&gt;Guarda l'album su Google Foto&lt;/a&gt;&lt;/p&gt;</description>
+      <media:content url="https://lh3.googleusercontent.com/pw/AP1GczOX8HDFN36M5arz7FAKvdGl2ZSBpwG7_zR6SQwnWiZ_t8ML8_TBiDCUFuarTNgpQ43qCM_uV5mMP2YqbBjKxV1W0eE4Yp-fMiRwla0FyGFmPd6wl9lu=w600-h315-p-k" medium="image" type="image/jpeg" width="600" height="315" />
+      <media:thumbnail url="https://lh3.googleusercontent.com/pw/AP1GczOX8HDFN36M5arz7FAKvdGl2ZSBpwG7_zR6SQwnWiZ_t8ML8_TBiDCUFuarTNgpQ43qCM_uV5mMP2YqbBjKxV1W0eE4Yp-fMiRwla0FyGFmPd6wl9lu=w600-h315-p-k" width="600" height="315" />
     </item>
     <item>
       <title>2014-01-10 Il Ghiottone Raffinato</title>
