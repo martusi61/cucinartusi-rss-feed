@@ -6,7 +6,7 @@
     <atom:link href="https://raw.githubusercontent.com/martusi61/cucinartusi-rss-feed/main/foto-cucinartusi-2019.xml" rel="self" type="application/rss+xml" />
     <description>Album fotografici pubblici di Maurizio Artusi, CucinArtusi.it, anno 2019: approfondimento enogastronomico in Sicilia.</description>
     <language>it-it</language>
-    <lastBuildDate>Sun, 27 Dec 2026 20:48:51 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 28 Dec 2026 00:12:03 +0000</lastBuildDate>
     <ttl>1440</ttl>
     <item>
       <title>2019-12-21 e 22 Birre di Natale in Abbazia</title>
@@ -549,13 +549,6 @@
       <media:thumbnail url="https://lh3.googleusercontent.com/pw/AP1GczOO2NHefdwyItBqhnKRHNFbtf-RWW1H9uBdyJUSR6K2HsY7IBU8HwHrVkV_2DJaLy7wvQRAa-FRA_u-C_UKPD1kWWJhxzyed0DuN3kNmjghnxFYcR1I=w600-h315-p-k" width="600" height="315" />
     </item>
     <item>
-      <title>2019-05-16 Pizzeria Bellotero</title>
-      <link>https://photos.app.goo.gl/tLeVXDoXiBKjMCbj7</link>
-      <guid isPermaLink="true">https://photos.app.goo.gl/tLeVXDoXiBKjMCbj7</guid>
-      <pubDate>Thu, 16 May 2019 12:00:00 +0000</pubDate>
-      <description>&lt;p&gt;Album fotografico con 0 elementi.&lt;/p&gt;&lt;p&gt;&lt;a href="https://photos.app.goo.gl/tLeVXDoXiBKjMCbj7"&gt;Guarda l'album su Google Foto&lt;/a&gt;&lt;/p&gt;</description>
-    </item>
-    <item>
       <title>2019-05-15 Ristorante Ciciritto</title>
       <link>https://photos.app.goo.gl/BVLS5FUPJbPvs8ET8</link>
       <guid isPermaLink="true">https://photos.app.goo.gl/BVLS5FUPJbPvs8ET8</guid>
@@ -601,20 +594,11 @@
       <media:thumbnail url="https://lh3.googleusercontent.com/pw/AP1GczNJFTxVp0oNUVBhMhEY4BtdgSO8qOAZEatQ2NASSQOwnnEGgGxUUa7xRdwUXslSYwC7mAXRYmV0eh-8QS5laNpgElXvRe37esLa9yo33H11K4iOMy1n=w600-h315-p-k" width="600" height="315" />
     </item>
     <item>
-      <title>2019-05-02 Le monocromie di Giuseppe Giuliano</title>
-      <link>https://photos.app.goo.gl/cMfNB62AWoBmi54y6</link>
-      <guid isPermaLink="true">https://photos.app.goo.gl/cMfNB62AWoBmi54y6</guid>
-      <pubDate>Thu, 02 May 2019 12:00:00 +0000</pubDate>
-      <description>&lt;p&gt;Album fotografico con 0 elementi.&lt;/p&gt;&lt;p&gt;&lt;a href="https://photos.app.goo.gl/cMfNB62AWoBmi54y6"&gt;Guarda l'album su Google Foto&lt;/a&gt;&lt;/p&gt;</description>
-    </item>
-    <item>
       <title>2019-04-25 Matteo Salvini a Monreale</title>
       <link>https://photos.app.goo.gl/B2YgHu14wg7EAyhe6</link>
       <guid isPermaLink="true">https://photos.app.goo.gl/B2YgHu14wg7EAyhe6</guid>
       <pubDate>Thu, 25 Apr 2019 12:00:00 +0000</pubDate>
-      <description>&lt;p&gt;&lt;img src="https://lh3.googleusercontent.com/pw/AP1GczPXJEa5hZ7NcUS8ccPTdlVL5C85gtokA5y84yYQlObZfOh-jgFEKS-t5bfEvdZzTTj3eEalfMGSrUmtmH3ICCsjhuq_FTIoBLE83bJzmVrcWLInd3Tq=w600-h315-p-k" alt="" /&gt;&lt;/p&gt;&lt;p&gt;Album fotografico con 78 elementi.&lt;/p&gt;&lt;p&gt;&lt;a href="https://photos.app.goo.gl/B2YgHu14wg7EAyhe6"&gt;Guarda l'album su Google Foto&lt;/a&gt;&lt;/p&gt;</description>
-      <media:content url="https://lh3.googleusercontent.com/pw/AP1GczPXJEa5hZ7NcUS8ccPTdlVL5C85gtokA5y84yYQlObZfOh-jgFEKS-t5bfEvdZzTTj3eEalfMGSrUmtmH3ICCsjhuq_FTIoBLE83bJzmVrcWLInd3Tq=w600-h315-p-k" medium="image" type="image/jpeg" width="600" height="315" />
-      <media:thumbnail url="https://lh3.googleusercontent.com/pw/AP1GczPXJEa5hZ7NcUS8ccPTdlVL5C85gtokA5y84yYQlObZfOh-jgFEKS-t5bfEvdZzTTj3eEalfMGSrUmtmH3ICCsjhuq_FTIoBLE83bJzmVrcWLInd3Tq=w600-h315-p-k" width="600" height="315" />
+      <description>&lt;p&gt;Album fotografico con 78 elementi.&lt;/p&gt;&lt;p&gt;&lt;a href="https://photos.app.goo.gl/B2YgHu14wg7EAyhe6"&gt;Guarda l'album su Google Foto&lt;/a&gt;&lt;/p&gt;</description>
     </item>
     <item>
       <title>2019-04-18 Il Torrone di Davide Scancarello a Caltanissetta</title>
@@ -633,13 +617,6 @@
       <description>&lt;p&gt;&lt;img src="https://lh3.googleusercontent.com/pw/AP1GczPV8nBE32UC9hQq194aofoMajb--f5gVAfrGfuNmR4bhGApctW355MebDH6NrLKcHrtCu1rsRKJ_QYuX8HUdFjJ27adFH6BLubtB-UQU3aZOstXnYP6=w600-h315-p-k" alt="" /&gt;&lt;/p&gt;&lt;p&gt;Album fotografico con 277 elementi.&lt;/p&gt;&lt;p&gt;&lt;a href="https://photos.app.goo.gl/C7jyzPbiYX1kr3dw8"&gt;Guarda l'album su Google Foto&lt;/a&gt;&lt;/p&gt;</description>
       <media:content url="https://lh3.googleusercontent.com/pw/AP1GczPV8nBE32UC9hQq194aofoMajb--f5gVAfrGfuNmR4bhGApctW355MebDH6NrLKcHrtCu1rsRKJ_QYuX8HUdFjJ27adFH6BLubtB-UQU3aZOstXnYP6=w600-h315-p-k" medium="image" type="image/jpeg" width="600" height="315" />
       <media:thumbnail url="https://lh3.googleusercontent.com/pw/AP1GczPV8nBE32UC9hQq194aofoMajb--f5gVAfrGfuNmR4bhGApctW355MebDH6NrLKcHrtCu1rsRKJ_QYuX8HUdFjJ27adFH6BLubtB-UQU3aZOstXnYP6=w600-h315-p-k" width="600" height="315" />
-    </item>
-    <item>
-      <title>2019-04-12 Concorso Desco Sicano a Sciacca</title>
-      <link>https://photos.app.goo.gl/PMwyHUCYtej5sXCS9</link>
-      <guid isPermaLink="true">https://photos.app.goo.gl/PMwyHUCYtej5sXCS9</guid>
-      <pubDate>Fri, 12 Apr 2019 12:00:00 +0000</pubDate>
-      <description>&lt;p&gt;Album fotografico con 0 elementi.&lt;/p&gt;&lt;p&gt;&lt;a href="https://photos.app.goo.gl/PMwyHUCYtej5sXCS9"&gt;Guarda l'album su Google Foto&lt;/a&gt;&lt;/p&gt;</description>
     </item>
     <item>
       <title>2019-04-10 e 11 XX Trofeo Martina Visconti a Cefalù</title>
@@ -676,13 +653,6 @@
       <description>&lt;p&gt;&lt;img src="https://lh3.googleusercontent.com/pw/AP1GczNWnoyuRuKUtMbHqaa2zwq4QPKFa9v-hl19gVaO1yN3WQsIxUMRuRj2vIl-5Q7E1fZHNmOdTU9HhU21d6mTFD0tsE4d5kWkP1VemzEBXpxFz_uNhqn7=w600-h315-p-k" alt="" /&gt;&lt;/p&gt;&lt;p&gt;Album fotografico con 289 elementi.&lt;/p&gt;&lt;p&gt;&lt;a href="https://photos.app.goo.gl/LQNZuF2FAKS2i6o97"&gt;Guarda l'album su Google Foto&lt;/a&gt;&lt;/p&gt;</description>
       <media:content url="https://lh3.googleusercontent.com/pw/AP1GczNWnoyuRuKUtMbHqaa2zwq4QPKFa9v-hl19gVaO1yN3WQsIxUMRuRj2vIl-5Q7E1fZHNmOdTU9HhU21d6mTFD0tsE4d5kWkP1VemzEBXpxFz_uNhqn7=w600-h315-p-k" medium="image" type="image/jpeg" width="600" height="315" />
       <media:thumbnail url="https://lh3.googleusercontent.com/pw/AP1GczNWnoyuRuKUtMbHqaa2zwq4QPKFa9v-hl19gVaO1yN3WQsIxUMRuRj2vIl-5Q7E1fZHNmOdTU9HhU21d6mTFD0tsE4d5kWkP1VemzEBXpxFz_uNhqn7=w600-h315-p-k" width="600" height="315" />
-    </item>
-    <item>
-      <title>2019-03-31 Cibo Nostrum a Catania</title>
-      <link>https://photos.app.goo.gl/qMFSThuaK8y4FHbs6</link>
-      <guid isPermaLink="true">https://photos.app.goo.gl/qMFSThuaK8y4FHbs6</guid>
-      <pubDate>Sun, 31 Mar 2019 12:00:00 +0000</pubDate>
-      <description>&lt;p&gt;Album fotografico con 0 elementi.&lt;/p&gt;&lt;p&gt;&lt;a href="https://photos.app.goo.gl/qMFSThuaK8y4FHbs6"&gt;Guarda l'album su Google Foto&lt;/a&gt;&lt;/p&gt;</description>
     </item>
     <item>
       <title>2019-03-18 Head to Head al Cantavespri di Palermo</title>
